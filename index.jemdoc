@@ -5,8 +5,6 @@
 ~~~
 {}{img_left}{photo4.jpg}{}{350px}{}{}
 
-# *I am hiring a postdoc/PhD student on [AICQM_Inria_postdoc_announcement.pdf this project]! If interested, feel free to reach out.*
-
 == Briefly
 
 I am a tenure-track researcher (chaire de professeur junior) at Inria Sorbonne Université. I am a member of the Inria project-team Megavolt. 
@@ -28,9 +26,22 @@ Here is a short [cv_english.pdf CV].
 
 ~~~
 
+== Group
+
+~~~
+
+*I am hiring a postdoc student to work on [postdoc_call_I1.pdf this project!] No prior knowledge in quantum physics is needed. If interested, feel free to reach out.*
+
+~~~
+
+- Victor Baillet (PhD, since 2026), co-advised with [https://florentkrzakala.com/ Florent Krzakala] and [https://thebiglouloup.github.io/loucaspillaudvivien/about.html Loucas Pillaud-Vivien]
+- Juntao Dong (PhD, since 2027), co-advised with [https://perso.lpsm.paris/~msangnier/ Maxime Sangnier]
+- [https://victorissa.fr/ Victor Issa] (Postdoc, since 2026), co-advised with [https://brloureiro.github.io/ Bruno Loureiro]
+
+
 == Publications and Preprints
 
-- R. Berthier. *The Multiple Timescales of Gradient Descent on the Edge of Stability: A Perturbative Derivation of the Central Flow*, 2026, preprint.
+- R. Berthier. *The multiple timescales of gradient descent on the edge of stability: a perturbative derivation of the central flow*, 2026, preprint.
 \n\[[https://arxiv.org/abs/2609.01034 arXiv], [https://inria.hal.science/hal-05733956 hal]\] \<span class=\"toggle-trigger\"\>\[Show Abstract\]\<span\> 
 \<div class=\"toggle-wrap\"\>
 *Abstract:* The central flow of Cohen et al.~(2025) is an empirically accurate continuous-time model of gradient descent at the edge of stability in deep learning, However, its derivation is heuristic. We propose a perturbative regime in which the central flow is the limit of gradient descent: we assume that the loss decomposes as $f = g + \varepsilon h$; in the limit $\varepsilon \to 0$, the dynamics of gradient descent with learning rate $\eta$ converge to the gradient flow of $h$ constrained to the minimizers of $g$ of sharpness at most $2/\eta$. Our approach is formal rather than rigorous; it treats gradient descent as a singularly perturbed dynamical system in $\varepsilon$. Three timescales emerge: a fast timescale of oscillations along the sharpest direction, an intermediate timescale of the self-stabilization mechanism, and a slow timescale of the dynamics along the minimizers of $g$---the central flow. Using the method of multiple scales, a classical formal method from singular perturbation theory, we derive the expansion of the dynamics in $\varepsilon$: the central flow emerges as the leading-order term in the expansion, while the self-stabilization mechanism appears in the next-order term. We study this mechanism beyond previous analyses: with a single eigenvalue at the edge of stability, we compute the slow drift of the energy of the fluctuations; with several eigenvalues at the edge of stability, we derive the self-stabilization system and explain why fluctuations persist.
